@@ -1,0 +1,284 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #111113;
+    color: #eee9df;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* HEADER */
+
+.hero {
+    padding: 65px 8% 75px;
+    background: linear-gradient(120deg, #19191d, #111113);
+    border-bottom: 1px solid #29292c;
+}
+
+.logo {
+    font-size: clamp(55px, 9vw, 100px);
+    font-weight: bold;
+    color: #e9bd69;
+    letter-spacing: 3px;
+    margin-bottom: 45px;
+}
+
+.logo span, h2 span {
+    color: #c58d45;
+}
+
+.eyebrow {
+    color: #c99a50;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.hero h2 {
+    font-size: clamp(35px, 5vw, 65px);
+    max-width: 750px;
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.hero h2 span {
+    color: #e9bd69;
+}
+
+.hero-text {
+    color: #aaa6a0;
+    max-width: 490px;
+    line-height: 1.8;
+}
+
+/* BUTTONS */
+
+.main-button {
+    background: #e9bd69;
+    color: #171513;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background: #f4d18c;
+    transform: translateY(-2px);
+}
+
+.outline-button {
+    background: transparent;
+    border: 1px solid #b68a4a;
+    color: #e9bd69;
+    padding: 13px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* SECTIONS */
+
+.section {
+    padding: 65px 8%;
+}
+
+.section-heading {
+    margin-bottom: 30px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.section-description {
+    color: #aaa6a0;
+    margin-top: 12px;
+}
+
+/* MOVIE FORM */
+
+.form-card {
+    background: #1d1d22;
+    border: 1px solid #303035;
+    padding: 32px;
+    border-radius: 10px;
+    max-width: 550px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+form label {
+    color: #d8d2c8;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+input, select {
+    background: #29292f;
+    border: 1px solid #414148;
+    color: #eee9df;
+    padding: 13px;
+    border-radius: 5px;
+    outline: none;
+    width: 100%;
+}
+
+input:focus, select:focus {
+    border-color: #e9bd69;
+}
+
+form button {
+    margin-top: 15px;
+    align-self: flex-start;
+}
+
+/* MOVIE COLLECTION */
+
+.search-bar {
+    display: flex;
+    gap: 12px;
+    max-width: 700px;
+    margin-bottom: 30px;
+}
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.movie-card {
+    background: #1d1d22;
+    border: 1px solid #303035;
+    padding: 24px;
+    border-radius: 9px;
+    transition: 0.3s;
+}
+
+.movie-card:hover {
+    border-color: #b68a4a;
+    transform: translateY(-4px);
+}
+
+.movie-card h3 {
+    color: #e9bd69;
+    font-size: 21px;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+.movie-card p {
+    color: #aaa6a0;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.movie-rating {
+    color: #e9bd69 !important;
+    font-size: 17px !important;
+}
+
+.delete-button {
+    margin-top: 12px;
+    background: transparent;
+    color: #d18b82;
+    border: 1px solid #65413d;
+    padding: 8px 13px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.empty-message {
+    color: #888;
+    grid-column: 1 / -1;
+}
+
+/* MATHS CORNER */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.stat-card {
+    background: #1d1d22;
+    border: 1px solid #303035;
+    padding: 27px;
+    border-radius: 9px;
+}
+
+.stat-card p {
+    color: #aaa6a0;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.stat-card h3 {
+    color: #e9bd69;
+    font-size: 29px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 1px solid #303035;
+}
+
+footer h2 {
+    color: #e9bd69;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: #aaa6a0;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.copyright {
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .hero {
+        padding: 45px 7% 60px;
+    }
+
+    .logo {
+        margin-bottom: 35px;
+    }
+
+    .section {
+        padding: 50px 7%;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .search-bar {
+        flex-wrap: wrap;
+    }
+}
